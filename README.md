@@ -1,3 +1,2 @@
-Hello Git
-Aprendendo Git passo a passo
-Alteração feita direto no GitHub.
+Alteração que veio do GitHub
+Linha criada na branch feature-teste
